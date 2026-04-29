@@ -7,18 +7,19 @@
 <p align="center">
   <a href="https://linkedin.com/in/blas-vernazza"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.fiverr.com/blas_vernazza"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a>
-  <a href="mailto:tu-email@correo.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:blasvernazza123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 🚀 Sobre Mí
 
-Soy un apasionado **Desarrollador Full Stack & Mobile** basado en Buenos Aires, Argentina 🇦🇷. Con más de 2 años de experiencia, me especializo en transformar ideas complejas en interfaces modernas, rápidas y escalables. 
+Soy un **Desarrollador Full Stack & Mobile** basado en Buenos Aires, Argentina 🇦🇷. Me especializo en construir aplicaciones de alto rendimiento utilizando arquitecturas modernas como **Monorepos (Turborepo)** e integrando **Inteligencia Artificial** para optimizar flujos de trabajo.
 
-- 🔭 Actualmente trabajando en proyectos freelance para clientes internacionales.
-- ⚡ Me enfoco en el **código limpio**, arquitecturas sólidas y una experiencia de usuario impecable.
-- 🌱 Siempre aprendiendo nuevas tecnologías, actualmente profundizando en **Astro** y optimización de rendimiento en **React Native**.
+- 🔭 Actualmente liderando el desarrollo de **Memo.ai**, una plataforma que revoluciona el estudio con IA.
+- ⚡ Experto en **TypeScript**, **NestJS** y **Next.js**, enfocado en escalabilidad y experiencias de usuario premium.
+- ☁️ Especializado en infraestructura cloud con **AWS S3**, bases de datos serverless (**Neon**) y validación de datos con **Zod**.
+- 🌱 Siempre explorando nuevas fronteras, actualmente profundizando en optimización de **LLMs** y animaciones avanzadas con **Motion**.
 
 ---
 
@@ -26,19 +27,26 @@ Soy un apasionado **Desarrollador Full Stack & Mobile** basado en Buenos Aires, 
 
 <div align="center">
   
-  **Frontend**
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  **Frontend & Mobile**  
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" />
 
-  **Backend & Database**
+  **Backend & Cloud**  
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 
-  **Mobile**
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  **Tools & Architecture**  
+  <img src="https://img.shields.io/badge/Turborepo-000000?style=for-the-badge&logo=turborepo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" />
+  <img src="https://img.shields.io/badge/Better_Auth-FFFFFF?style=for-the-badge&logo=auth0&logoColor=black" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
 
 </div>
 
@@ -57,17 +65,19 @@ Soy un apasionado **Desarrollador Full Stack & Mobile** basado en Buenos Aires, 
 
 ---
 
-### 🛠️ Algunos de mis trabajos recientes
-- **IAR**: Diseño e implementación de interfaz para pasteurizadora industrial (Node-RED, JS, CSS).
-- **Proyectos Internacionales**: Desarrollo de apps móviles escalables y sitios web de alto impacto.
+### 🛠️ Proyectos Destacados
+
+- **[Memo.ai](https://memo-ai-app.vercel.app/)**: Plataforma de productividad Full Stack que utiliza IA para transformar documentos en material de estudio. Arquitectura de monorepo con **Next.js**, **NestJS**, **Python** y **AWS S3**.
+- **IAR**: Desarrollo de interfaz industrial para pasteurizadoras utilizando **Node-RED** y **JavaScript**, enfocada en monitorización en tiempo real.
+- **Freelance Internacional**: Desarrollo de aplicaciones móviles escalables y soluciones web personalizadas para clientes globales.
 
 ---
 
 ### 📫 Conéctate conmigo
-¿Tienes un proyecto en mente o simplemente quieres saludar?
+¿Tienes un proyecto en mente o quieres hablar de tech?
 - 💼 **LinkedIn:** [blas-vernazza](https://linkedin.com/in/blas-vernazza)
 - 🚀 **Fiverr:** [blas_vernazza](https://www.fiverr.com/blas_vernazza)
-- 📧 **Personal:** blasvernazza@tu-email.com (reemplaza con el real)
+- 📧 **Personal:** [blasvernazza123@gmail.com](mailto:blasvernazza123@gmail.com)
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />

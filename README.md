@@ -97,7 +97,7 @@ Mi trabajo combina **estrategia de arquitectura y ejecución técnica de precisi
 
 ### 🛠️ Proyectos Destacados
 
-- ⚡ **[Koko CLI](https://github.com/BlasVernazza06/koko)**: Herramienta de línea de comandos de alto rendimiento y cero dependencias desarrollada en **Go** y **Cobra**, diseñada para el andamiaje rápido de microservicios y la sincronización de monorrepos locales con soporte para **Docker**.
+- ⚡ **[Koko CLI](https://github.com/BlasVernazza06/koko-cli)**: Herramienta de línea de comandos de alto rendimiento y cero dependencias desarrollada en **Go** y **Cobra**, diseñada para el andamiaje rápido de microservicios y la sincronización de monorrepos locales con soporte para **Docker**.
 - 🧠 **[Memo.ai](https://memo-ai-web.vercel.app/)**: Ecosistema de aprendizaje y productividad académica basado en **RAG e IA Híbrida**. Arquitectura de monorepo con **Next.js**, **NestJS**, **Python**, **AWS S3** y base de datos vectorial en **Neon**.
 - 📊 **[MelonApp](https://github.com/BlasVernazza06)**: Workspace Kanban colaborativo con motor Drag-and-Drop optimizado (**dnd-kit**), sincronización de estado bidireccional y suscripciones en tiempo real con **Supabase** y **React**.
 - 💬 **[StudyHub](https://github.com/BlasVernazza06)**: Hub educativo en tiempo real que unifica edición colaborativa de texto enriquecido (**Tiptap**), mensajería instantánea distribuida con **Pusher** y persistencia en **Prisma/Neon**.
